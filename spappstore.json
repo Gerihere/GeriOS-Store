@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "GeriOS",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000C7",
+      "name": "GeriOS",
+      "version": "0.8.1-ui",
+      "versionCode": 9,
+      "summary": "Interface test only. No phone or vehicle connection. Untested on hardware.",
+      "author": "GeriOS (based on SensusCarPlay by klusekP)",
+      "url": "packages/0x000000C7-0.8.1-ui.zip",
+      "size": 44739,
+      "sha256": "e54bd28c704929a8ea393dc190c4d47589f08d6e0ba9147552858a663f8342b6",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
